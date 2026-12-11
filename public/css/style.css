@@ -1,0 +1,133 @@
+/* ====== Web Profil & Informasi Jurusan PPLG — SMK Negeri 4 Tasikmalaya ====== */
+:root{
+  --bg:#163a5f;      /* latar halaman */
+  --teal:#21aba5;    /* navbar & kotak isi */
+  --mint:#45eba5;    /* aksen / tombol */
+  --mint-soft:#baffe2;
+  --panel:#1d566e;   /* panel isi */
+  --blue:#006cdb;    /* menu aktif */
+  --blue-dark:#0055ad;
+  --ring:#f7ff9e;    /* cincin foto guru */
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:#fff;min-height:100vh}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+ul{list-style:none}
+
+/* ---------- Navbar ---------- */
+.navbar{height:86px;background:var(--teal);display:flex;align-items:center;justify-content:space-between;padding:0 24px 0 6px}
+.brand{display:flex;align-items:center;gap:10px}
+.brand .logo-smk{height:84px;width:auto}
+.brand .logo-pplg{height:73px;width:74px;border-radius:50%}
+.nav-menu{display:flex;align-items:center;gap:6px}
+.nav-link{display:flex;align-items:center;gap:4px;height:77px;padding:0 18px 0 8px;border-radius:44px;font-weight:700;font-size:24px;transition:background .2s}
+.nav-link img{height:56px;width:auto}
+.nav-link:hover{background:rgba(0,108,219,.55)}
+.nav-link.active{background:var(--blue)}
+
+/* ---------- Tombol ---------- */
+.btn-mint{display:inline-flex;align-items:center;justify-content:center;gap:16px;background:var(--mint);color:#000;font-weight:700;font-size:24px;height:68px;min-width:198px;padding:0 32px}
+.btn-mint svg{width:36px;height:auto}
+.btn-mint:hover{filter:brightness(.92)}
+.btn-teal{display:inline-flex;align-items:center;justify-content:center;background:var(--teal);color:#fff;font-weight:700;font-size:20px;height:56px;width:223px}
+.btn-teal:hover{filter:brightness(1.1)}
+
+/* ---------- Avatar guru ---------- */
+.avatar{border-radius:50%;background:var(--ring);padding:5px;flex-shrink:0}
+.avatar img{width:100%;height:100%;object-fit:cover;border-radius:50%}
+.avatar.sm{width:96px;height:118px}
+.avatar.xs{width:80px;height:109px}
+.avatar.lg{width:271px;height:339px;padding:14px}
+
+/* ====================== HALAMAN AWAL (TV-1) ====================== */
+.welcome{display:grid;grid-template-columns:1fr 1fr;min-height:100vh;overflow:hidden}
+.welcome-left{position:relative;overflow:hidden}
+.welcome-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.6}
+.welcome-blob{position:absolute;left:-299px;top:-64px;width:761px;height:186px;border-radius:50%;background:var(--teal);opacity:.9}
+.welcome-brand{position:absolute;left:14px;top:14px;display:flex;align-items:center;gap:26px;z-index:2}
+.welcome-brand img{height:100px;width:auto}
+.welcome-brand span{font-weight:700;font-size:24px;line-height:1.2;color:#fff2f2}
+.welcome-body{position:absolute;left:118px;top:116px;z-index:2}
+.welcome-body h2{font-size:36px;font-weight:700;color:#f5f5f5;text-shadow:0 2px 6px rgba(0,0,0,.35)}
+.welcome-body h1{font-size:96px;font-weight:700;color:#f5f5f5;line-height:1.1;margin:10px 0 0 10px}
+.welcome-body p{font-size:20px;font-weight:700;margin-top:6px;text-shadow:0 2px 6px rgba(0,0,0,.35)}
+.welcome-body .btn-teal{margin:76px 0 0 23px}
+.welcome-right{position:relative;background:var(--bg);overflow:hidden}
+.welcome-right img{position:absolute;left:-24px;top:-100px;width:700px;height:875px;object-fit:cover}
+
+/* ====================== DASHBOARD (TV-2) ====================== */
+.page{padding:29px 42px 40px}
+.panel{background:var(--panel)}
+.dash{display:grid;grid-template-columns:520px 1fr;grid-template-areas:"teks foto" "fasilitas foto";gap:0 28px;padding:23px 15px 15px;min-height:572px}
+.dash-teks{grid-area:teks;padding:0 0 0 15px;font-size:24px;line-height:1.2}
+.dash-foto{grid-area:foto;align-self:start;margin-top:19px}
+.dash-foto img{width:100%;max-width:626px;height:378px;object-fit:cover;border-radius:32px}
+.fasilitas{grid-area:fasilitas;align-self:end;background:var(--mint);color:#000;padding:8px 20px 20px;width:516px;min-height:218px;margin-bottom:0}
+.fasilitas h3{font-size:32px;font-weight:700;margin-bottom:18px;color:#000;text-shadow:0 2px 4px rgba(0,0,0,.25)}
+.fasilitas ul{display:grid;grid-template-columns:1fr 1fr;gap:16px 0;font-size:24px;font-weight:700;list-style:disc inside}
+
+/* ====================== DATA GURU (TV-3) ====================== */
+.guru-head{display:flex;justify-content:space-between;align-items:flex-start;max-width:1056px;margin:0 auto;min-height:216px}
+.guru-title{display:flex;align-items:center;gap:20px;padding-top:6px}
+.guru-title img{height:182px;width:auto}
+.guru-title h1{font-size:24px;font-weight:700;line-height:1.2}
+.kepala{width:187px;height:185px;border-radius:50%;border:3px solid var(--mint);background:var(--panel);display:flex;flex-direction:column;align-items:center;padding-top:10px;gap:10px;font-size:20px;margin-top:14px;transition:transform .2s}
+.kepala:hover{transform:scale(1.04)}
+.guru-grid{display:grid;grid-template-columns:repeat(4,247px);gap:18px 14px;justify-content:center;padding-bottom:30px}
+.guru-card{height:184px;border:3px solid var(--mint);border-radius:18px;background:var(--panel);display:flex;flex-direction:column;align-items:center;padding-top:5px;gap:10px;font-size:20px;text-align:center;transition:transform .2s,box-shadow .2s}
+.guru-card:hover{transform:translateY(-4px);box-shadow:0 8px 18px rgba(0,0,0,.35)}
+
+/* ====================== DETAIL GURU (TV-5 s/d TV-13) ====================== */
+.detail{position:relative;margin:57px 43px 0;min-height:610px;background:var(--panel);border-radius:51px}
+.detail .avatar.lg{position:absolute;left:-30px;top:-37px}
+.detail h1{position:absolute;left:301px;top:58px;font-size:48px;font-weight:700}
+.detail-isi{position:absolute;left:260px;right:30px;top:139px;height:381px;background:var(--teal);border-radius:37px;padding:36px 44px;font-size:24px;line-height:1.4}
+.detail .btn-mint{position:absolute;left:37px;bottom:59px;height:74px;min-width:188px}
+
+/* ====================== ABOUT (TV-4) ====================== */
+.about{display:grid;grid-template-columns:622px 1fr;gap:20px;padding:44px 25px 0 25px}
+.about-kiri .head{display:flex;align-items:center;gap:26px;padding-left:31px}
+.about-kiri .head img{width:234px;height:230px;border-radius:50%}
+.about-kiri .head h1{font-size:48px;font-weight:700;line-height:1.2}
+.about-kiri p{font-size:24px;font-weight:700;margin-top:12px;line-height:1.25}
+.keahlian{display:flex;justify-content:space-between;align-items:center;margin-top:28px;width:491px;height:204px;background:var(--blue-dark);border:4px solid var(--mint-soft);border-radius:18px;padding:7px 14px 14px 17px}
+.keahlian h3{font-family:'Iosevka Charon','Inter',monospace;font-size:24px;text-shadow:0 4px 4px rgba(12,12,13,.1);margin-bottom:12px}
+.keahlian li{font-size:20px;font-weight:700;margin:0 0 14px 30px;list-style:disc}
+.keahlian img{width:167px;height:167px;object-fit:cover}
+.about-kanan{padding:31px 0 0 27px}
+.foto-frame{background:var(--mint);width:533px;height:348px;padding:20px 35px}
+.foto-frame img{width:100%;height:100%;object-fit:cover}
+.about-kembali{position:fixed;right:36px;bottom:29px}
+
+/* ====================== VERIFIKASI / LOGIN (TV-14) ====================== */
+.login-wrap{display:flex;justify-content:center;padding:39px 20px}
+.login-card{width:572px;background:var(--mint);border-radius:33px;padding:20px 32px 20px}
+.login-inner{background:var(--teal);margin:0 -0px;padding:29px 23px 30px;margin:0 -12px}
+.login-inner h1{text-align:center;font-size:40px;line-height:1.2;font-weight:700;margin-bottom:38px;text-shadow:-2px -2px 0 #0b2a2a,2px -2px 0 #0b2a2a,-2px 2px 0 #0b2a2a,2px 2px 0 #0b2a2a}
+.login-inner label{display:block;font-size:32px;font-weight:700;margin:0 0 6px 18px}
+.input{width:100%;height:90px;margin-bottom:34px;background:#f0f0f0;border:4px solid #ccc;border-radius:23px;padding:0 24px;font:inherit;font-size:28px;color:#111}
+.input:focus{outline:3px solid var(--blue);outline-offset:2px}
+.login-inner .btn-mint{width:100%;border-radius:23px;margin-top:-4px}
+.pesan-error{background:#ffd9d9;color:#8a0000;border-radius:12px;padding:10px 16px;margin-bottom:20px;font-weight:700}
+.login-kembali{position:fixed;left:59px;bottom:45px}
+
+/* ====================== Responsif ====================== */
+@media (max-width:1100px){
+  .navbar{flex-direction:column;height:auto;padding:8px}
+  .nav-link{font-size:18px;height:60px}.nav-link img{height:40px}
+  .welcome{grid-template-columns:1fr}.welcome-right{display:none}
+  .dash{grid-template-columns:1fr;grid-template-areas:"teks" "foto" "fasilitas"}
+  .fasilitas{width:100%}
+  .guru-grid{grid-template-columns:repeat(2,1fr)}
+  .guru-head{flex-direction:column;align-items:center;gap:20px}
+  .about{grid-template-columns:1fr}.about-kanan{padding:0}.foto-frame,.keahlian{width:100%}
+  .detail{margin:90px 16px 24px;padding:200px 20px 24px}
+  .detail h1,.detail-isi,.detail .btn-mint{position:static;margin-bottom:20px}
+  .detail .avatar.lg{left:16px;top:-60px;width:180px;height:225px}
+}
+
+/* ====================== Auth tambahan ====================== */
+.btn-logout{border:0;background:transparent;color:#fff;font-family:inherit;cursor:pointer;padding:0 18px}
+.btn-logout:hover{background:rgba(220,60,60,.7)}
+.pesan-sukses{background:#d9ffe9;color:#0a5a2e;border-radius:12px;padding:10px 16px;margin-bottom:20px;font-weight:700}
